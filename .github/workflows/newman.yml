@@ -1,0 +1,8 @@
+name: Newman API tests
+on: push
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: npx newman run postman/sample-collection.json
